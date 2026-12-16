@@ -3,7 +3,7 @@
 - Repository: `w0002-coffee-roastery-catalog`
 - Concept: Coffee roastery catalog
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Soft sage editorial
 
 ## 1. Product Summary
@@ -70,3 +70,6 @@ Soft sage editorial theme with a warm bone canvas, hairline neutral borders, Fra
 
 ## 13. Scaffold Status
 The repository currently contains this PRD, the shared static shell, themed tokens, route placeholders, Docker deployment files, and lifecycle shell scripts. Content, data models, interactions, and automated tests follow in later tasks.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.

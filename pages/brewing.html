@@ -4,7 +4,7 @@
     <base href="../" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Brew Guides | Ember & Oak</title>
+    <title>Brew Guides | Ember &amp; Oak</title>
     <meta name="description" content="Design stock coffee roastery catalog with bean profiles, brew guides, journal notes, and visit page." />
     <meta name="author" content="gtkrshnaaa" />
     <meta name="creator" content="gtkrshnaaa" />
@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="brewing">
+  <body data-page="brewing" data-nav="brewing">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,47 @@
       <section class="page-hero">
         <p class="eyebrow">Brewing notes</p>
         <h1>Simple recipes for better cups.</h1>
-        <p class="lede">Editorial template for pour-over, French press, and espresso recipes with ratios and timing.</p>
+        <p class="lede">Every bean on the shelf has a starting recipe here. Weigh your coffee, use water you would drink on its own, and adjust one variable at a time.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Brew Guides">
+        <div class="info-block">
+          <h2>Pour-over</h2>
+          <p>A clean, bright cup for light and medium roasts.</p>
+          <ul class="info-list"><li>22 g coffee to 350 g water</li><li>Medium-fine grind</li><li>Bloom with 60 g water for 35 seconds</li><li>Finish in three slow pours, total time 2:45 to 3:15</li></ul>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Recipe cards</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Ratio and timing table</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Equipment notes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>French press</h2>
+          <p>A fuller cup for darker roasts and slow mornings.</p>
+          <ul class="info-list"><li>30 g coffee to 500 g water</li><li>Coarse grind</li><li>Steep for 4 minutes, then press gently</li><li>Pour off all coffee to avoid over-extraction</li></ul>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>Espresso</h2>
+          <p>A starting recipe for our house blend on a standard 58 mm basket.</p>
+          <ul class="info-list"><li>18 g in, 36 g out</li><li>Target time 27 to 32 seconds</li><li>Adjust grind for a steady 8 second first drop</li><li>Taste, then move one variable at a time</li></ul>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>
