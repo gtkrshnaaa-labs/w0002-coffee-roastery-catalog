@@ -107,4 +107,5 @@ w0002-coffee-roastery-catalog/
 
 ## Design Direction
 
-Soft sage editorial: canvas `#fbfbfa`, accent `#4a6f47`, primary button `#252724`. Display headings use `'Fraunces', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Roastery menu and order ticket: masthead ticker strip, double-rule header, square ticket buttons, menu-ledger catalog rows, receipt drawer, and arch-framed renders. Bespoke stylesheet: `src/styles/site.css`.
+
