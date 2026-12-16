@@ -26,16 +26,16 @@
     "title": "Ember & Oak Coffee Roasters complete site from PRD",
     "summary": "Design stock coffee roastery catalog with bean profiles, brew guides, journal notes, and visit page.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T10:10:09.327573Z",
-    "sealed_at": "2026-12-16T10:10:09.327573Z"
+    "revision": 2,
+    "created_at": "2026-12-16T11:44:51.244530Z",
+    "sealed_at": "2026-12-16T11:44:51.244530Z"
   },
   "project": {
     "name": "Ember & Oak Coffee Roasters",
     "path": "w0002-coffee-roastery-catalog",
     "branch": "devv",
-    "commit": "75e48c98875c49be04cb7de1836c830df52f0ac2",
-    "task_file": "tasks/002-implement-site-from-prd.md"
+    "commit": "251af981785eef43ec0992957c20db1699cf95c4",
+    "task_file": "tasks/003-unique-original-redesign.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "74f3aec16d37cd038c10d180bbc9b71a9a8761190e26da08e24283f6ddc25c35",
-      "bytes": 296955
+      "sha256": "27e1eef3533efe5f013cddea268b22c14a957148363434a1976ce1fb777699a8",
+      "bytes": 349975
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b5c2da50e53ab8f46e335f3b1054c746818ea3e8b781435ed0d90d4a22aa5958",
-      "bytes": 214423
+      "sha256": "5d4cba85b0918be812e87c09c05a741a436f73d033dc7ffc3d980484da3f50b1",
+      "bytes": 233172
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/beans.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6deeb747d99a33869cb57dd4143079c2ba6a478dac17ec1850a0c4c0dad74cf8",
-      "bytes": 192430
+      "sha256": "ea4190aa650290a097104f302b04b23a4cc258f77b235be19d57edc77c85334d",
+      "bytes": 228130
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/beans.html",
       "feature": "catalog",
@@ -150,17 +150,17 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a1e701c3776b34746bc95e9ee06886d041ff756b4ccb4d21b967d4a71280572c",
-      "bytes": 177729
+      "sha256": "27c20bf1346369b066bae1985c29148ad53fddb69e7cb031e3e813a4a78c6591",
+      "bytes": 144683
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/beans.html",
       "feature": "search",
-      "interaction": "Type \"House\" into search field",
+      "interaction": "Type \"House Espresso\" into search field",
       "goal": "Search narrows the catalog to matching items and updates result count.",
       "intent": "The search bar gives immediate visible feedback.",
       "description": "Catalog after typing a query shows fewer matching cards and an updated result count.",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6d44c466771632cd93925eba9cdd29cf6b396d224afcfb5cdce32ba9496ac2d6",
-      "bytes": 99130
+      "sha256": "9b5a09c3cd7f315b5814e17561646c747b5886e456779bfd94580749ff855926",
+      "bytes": 123913
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/beans.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fb7a80b68f9c7e5bb1e6997bfaa279348ea181151550c9ae53d470dd5f2b0f7f",
-      "bytes": 112001
+      "sha256": "9bfde675ecca352121b5a38e4f5165d2b87ab50dbc6061aea0fdb509406688e0",
+      "bytes": 138814
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/beans.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ff2be2d482679dfef11940deb85cfdc0bfb713e01c7674bf1d84a03bc5a7b8ff",
-      "bytes": 82366
+      "sha256": "afd84a6ac3ba73f8952617f2489fe96182004dd8f643c8065d00b6165966d8b4",
+      "bytes": 110600
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/beans.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8a8406f9eaeb9ab23489eefcdaf89c6603b704ae1a221042976f87b08efc772d",
-      "bytes": 60408
+      "sha256": "04d75fdb850e4b1896cbf4c4d11dfd50e4787855ca9a797fd965bd003489ce61",
+      "bytes": 82685
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/beans.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "89c8a4fe19c697428266e139c4d4b6533fdb0d0be557b39a24bed7b14d792536",
-      "bytes": 49548
+      "sha256": "bf5650145e7c816c57c941e343b43ecd9959aaed5f14f2984fc66268d68b48d1",
+      "bytes": 81214
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/beans.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5c5eaa23ca421e1f8386ec20e576c276d3bc6e1c46b964b159ebcaf409680e32",
-      "bytes": 48704
+      "sha256": "8d6962e584b9cdabbb03ab67139243934e83ac139d0237f1c72f75fed68df529",
+      "bytes": 80274
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/beans.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3f11e408d2539d12438e58dd731f4f6d5c8b7debfabb99b0de0e2c6a614b446b",
-      "bytes": 193773
+      "sha256": "28c6eb77da8846aacb957c426d344b5e359358375a00ab278b4876fd0ee7c6ef",
+      "bytes": 227366
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/beans/house-espresso.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b78d32139bbdb41678dca9a36bcfa5aaebba6021071cfb916b818db20dacf813",
-      "bytes": 191372
+      "sha256": "14e526970f11c4b93e67d386843000887a4f12ce9353e9040b6941d705c800c0",
+      "bytes": 233209
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/beans/house-espresso.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ebb903cf3fa82db7d74e9c09c55eedf378fb9a9e999d1560ce7d76054f1e7222",
-      "bytes": 155463
+      "sha256": "1dccb360b783aaefbf349f7971e9c67ac3f0123006cc4482b235fb98c6348b60",
+      "bytes": 169265
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cb2e2c4f91f7c57fd7c49cbac47bd130309d65b38ddade3917fa54b5035b6894",
-      "bytes": 189300
+      "sha256": "0433d081dfaeb0d3cc4817049bcbadf89babd15a80ac45b02af8936b18d9bc92",
+      "bytes": 219758
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/roasting-for-sweetness.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a974fc3fdc07410abbe936e7f872577147a6a3fdcd2f5a4286bdc24cbdb10ff7",
-      "bytes": 124785
+      "sha256": "8eb960deb2a74eae284b1aeda9d27f0a6d47e729714056cf2eda0c1beffa3136",
+      "bytes": 151922
     },
     {
       "id": "brewing-desktop",
       "file": "16-brewing-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-brewing-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-brewing-desktop.jpg",
       "state": "desktop",
       "page": "/pages/brewing.html",
       "feature": "brewing",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "be19687f9ed7c7dadb8ef1742b1757cafa322ca04f68518715cef18dcc5916fc",
-      "bytes": 128176
+      "sha256": "f01cb27b45fdf788d00b8c9598bd12f3953a61c62544d1c0853e3b2f609eae9f",
+      "bytes": 162688
     },
     {
       "id": "visit-desktop",
       "file": "17-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "980a12cc013ffbe8df944d968298cddce8f09ad853af911171209671c294ee88",
-      "bytes": 119626
+      "sha256": "2a3205058bc17fdad185b1c4b5852e3401aca3603af1637d48bfd3bb7e806f3a",
+      "bytes": 151482
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T10:10:09.327573Z",
-    "markdownSha256": "5529bff2015478b0af8eff271a8402e55efb44546d490f085fdfc4b55c90bd17",
-    "pdfSha256": "1f1d1bd8678e3f58f6d498e93553f6bf7f87a4aa5f6f7267667bb7d96b3cedc2",
-    "seal": "825380fb7fb72c4ecfc7e949d8f48a9d6227e5d7dbc4abf28189a3579597d802"
+    "runAt": "2026-12-16T11:44:51.244530Z",
+    "markdownSha256": "b80a932a607bde88ede1274e9effeb9fc8b690faf8a4d48fe9a2fc1d2c051567",
+    "pdfSha256": "b514d7ddffc5728eb9e4381a0f18c51e864febcddbaba7ec749a47aa691f89a9",
+    "seal": "a176560cc9effc79ade38d5077c4cb00b283e3e740caa00b5747e276e96d37ff"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T10:10:09.327573Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T11:44:51.244530Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "825380fb7fb72c4ecfc7e949d8f48a9d6227e5d7dbc4abf28189a3579597d802",
+    "digest": "a176560cc9effc79ade38d5077c4cb00b283e3e740caa00b5747e276e96d37ff",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Ember & Oak Coffee Roasters",
-  "updated_at": "2026-12-16T10:10:10.237472Z",
+  "updated_at": "2026-12-16T11:44:52.168580Z",
   "packages": [
     {
       "id": "task-002-coffee-roastery-catalog",
       "path": "tasks/task-002-coffee-roastery-catalog",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "825380fb7fb72c4ecfc7e949d8f48a9d6227e5d7dbc4abf28189a3579597d802"
+      "seal": "a176560cc9effc79ade38d5077c4cb00b283e3e740caa00b5747e276e96d37ff"
     }
   ]
 }
